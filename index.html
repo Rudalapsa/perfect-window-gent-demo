@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfect Window Cleaning Gent | Crystal Clear Windows</title>
+    <meta name="description" content="Professional window cleaning for homes and businesses in Gent, Belgium. Reliable, streak-free results every time.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#4FC3F7',
+                            dark: '#1C1C1C',
+                            light: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./styles.css">
+    
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    
+    <!-- Main JS -->
+    <script type="module" src="./main.js" defer></script>
+</head>
+<body class="bg-brand-light text-brand-dark antialiased font-sans overflow-x-hidden selection:bg-brand-blue selection:text-white">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-white/10 backdrop-blur-md border-b border-white/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="droplets" class="w-8 h-8 text-brand-blue"></i>
+                    <span class="font-bold text-xl tracking-tight text-white drop-shadow-sm nav-text">Perfect Window Cleaning</span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#services" class="text-white hover:text-brand-blue transition-colors text-sm font-medium nav-text drop-shadow-sm">Services</a>
+                    <a href="#difference" class="text-white hover:text-brand-blue transition-colors text-sm font-medium nav-text drop-shadow-sm">Our Work</a>
+                    <a href="#reviews" class="text-white hover:text-brand-blue transition-colors text-sm font-medium nav-text drop-shadow-sm">Reviews</a>
+                    <a href="#contact" class="bg-brand-blue text-white px-6 py-2.5 rounded-full text-sm font-medium hover:bg-sky-400 transition-colors shadow-lg shadow-brand-blue/30">Get Quote</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Clean modern windows with sunlight" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-brand-dark/40 mix-blend-multiply"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center hero-content">
+            <div class="glass-panel p-8 md:p-12 rounded-3xl max-w-3xl mx-auto inline-block">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight drop-shadow-lg">
+                    Crystal Clear Windows <br/><span class="text-brand-blue">in Gent</span>
+                </h1>
+                <p class="text-lg md:text-xl text-white/90 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                    Professional window cleaning for homes and businesses. Reliable, streak-free results every time.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-brand-blue text-white rounded-full font-semibold hover:bg-sky-400 transition-all shadow-[0_0_20px_rgba(79,195,247,0.4)] hover:shadow-[0_0_30px_rgba(79,195,247,0.6)] flex items-center justify-center gap-2">
+                        Get a Free Quote <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="tel:+3292234932" class="w-full sm:w-auto px-8 py-4 glass-button text-white rounded-full font-medium transition-all flex items-center justify-center gap-2">
+                        <i data-lucide="phone" class="w-5 h-5"></i> Call +32 9 223 49 32
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="py-12 bg-white relative z-20 -mt-8 rounded-t-[3rem] shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10 fade-up">
+                <p class="text-gray-500 font-medium max-w-2xl mx-auto text-lg">
+                    Perfect Window Cleaning Gent helps homeowners and businesses enjoy spotless, streak-free windows.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="flex flex-col items-center justify-center p-6 rounded-2xl bg-brand-light border border-gray-100 fade-up">
+                    <div class="flex items-center gap-1 text-yellow-400 mb-2">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <span class="text-xl font-bold text-brand-dark">4.2</span>
+                    </div>
+                    <span class="text-sm text-gray-500 font-medium text-center">Google Rating</span>
+                </div>
+                <div class="flex flex-col items-center justify-center p-6 rounded-2xl bg-brand-light border border-gray-100 fade-up" style="transition-delay: 100ms">
+                    <i data-lucide="map-pin" class="w-6 h-6 text-brand-blue mb-2"></i>
+                    <span class="text-sm text-gray-500 font-medium text-center">Local Gent Business</span>
+                </div>
+                <div class="flex flex-col items-center justify-center p-6 rounded-2xl bg-brand-light border border-gray-100 fade-up" style="transition-delay: 200ms">
+                    <i data-lucide="wrench" class="w-6 h-6 text-brand-blue mb-2"></i>
+                    <span class="text-sm text-gray-500 font-medium text-center">Pro Equipment</span>
+                </div>
+                <div class="flex flex-col items-center justify-center p-6 rounded-2xl bg-brand-light border border-gray-100 fade-up" style="transition-delay: 300ms">
+                    <i data-lucide="clock" class="w-6 h-6 text-brand-blue mb-2"></i>
+                    <span class="text-sm text-gray-500 font-medium text-center">Reliable & Punctual</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Premium Services</h2>
+                <div class="w-20 h-1 bg-brand-blue mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 group fade-up">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="home" class="w-7 h-7 text-brand-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Residential</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Interior and exterior cleaning for houses and apartments, leaving your home brighter.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 group fade-up" style="transition-delay: 100ms">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="building-2" class="w-7 h-7 text-brand-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Commercial</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Professional cleaning for offices, shops, and business buildings. Make a great first impression.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 group fade-up" style="transition-delay: 200ms">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="maximize" class="w-7 h-7 text-brand-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Frame & Sill</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Complete cleaning including frames, tracks, and window edges for a truly finished look.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 group fade-up" style="transition-delay: 300ms">
+                    <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <i data-lucide="calendar-check" class="w-7 h-7 text-brand-blue"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Maintenance</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Scheduled cleaning plans to keep your windows perfect year-round without the hassle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before / After Section -->
+    <section id="difference" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">See the Difference</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto text-lg">Our professional tools and techniques leave your windows perfectly clear.</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl relative h-[400px] md:h-[600px] fade-up slider-container">
+                <!-- Dirty Image (Background) -->
+                <div class="absolute inset-0 select-none pointer-events-none">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1200" alt="Dirty window" class="w-full h-full object-cover filter blur-[2px] brightness-75 sepia-[.2]" />
+                    <div class="absolute top-6 right-6 bg-brand-dark/50 backdrop-blur text-white px-4 py-1 rounded-full text-sm font-medium">Dirty</div>
+                </div>
+                
+                <!-- Clean Image (Foreground, Clipped) -->
+                <div class="absolute inset-0 select-none pointer-events-none slider-top-image" id="sliderImage">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=1200" alt="Clean window" class="w-full h-full object-cover" />
+                    <div class="absolute top-6 left-6 bg-brand-blue/80 backdrop-blur text-white px-4 py-1 rounded-full text-sm font-medium">Clean</div>
+                </div>
+
+                <!-- Slider Control -->
+                <input type="range" min="0" max="100" value="50" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20" id="sliderInput">
+                
+                <!-- Slider Line & Button -->
+                <div class="absolute top-0 bottom-0 w-1 bg-white cursor-ew-resize z-10 pointer-events-none slider-line" id="sliderLine">
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-brand-dark">
+                        <i data-lucide="move-horizontal" class="w-6 h-6"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 bg-brand-dark text-white relative">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="fade-up">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Why Gent Chooses Us</h2>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">We combine local expertise with premium equipment to deliver an unmatched cleaning experience. Your satisfaction is our guarantee.</p>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-brand-blue/20 flex items-center justify-center flex-shrink-0 text-brand-blue">
+                                <i data-lucide="check-circle" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-lg font-medium">Experienced local professionals</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-brand-blue/20 flex items-center justify-center flex-shrink-0 text-brand-blue">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-lg font-medium">Safe and careful cleaning methods</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-brand-blue/20 flex items-center justify-center flex-shrink-0 text-brand-blue">
+                                <i data-lucide="zap" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-lg font-medium">Fast response and scheduling</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-brand-blue/20 flex items-center justify-center flex-shrink-0 text-brand-blue">
+                                <i data-lucide="thumbs-up" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-lg font-medium">Satisfaction guaranteed</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative fade-up">
+                    <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1527689638836-411945a2b57c?auto=format&fit=crop&q=80&w=800" alt="Professional window cleaner" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl shadow-xl glass-panel-dark text-brand-dark">
+                        <div class="flex items-center gap-4">
+                            <div class="text-4xl font-bold text-brand-blue">100%</div>
+                            <div class="text-sm font-semibold leading-tight text-gray-800">Streak-Free<br>Guarantee</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">What Our Clients Say</h2>
+                <div class="flex items-center justify-center gap-2 text-yellow-400 mb-4">
+                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                    <i data-lucide="star" class="w-6 h-6 fill-current"></i>
+                    <i data-lucide="star-half" class="w-6 h-6 fill-current"></i>
+                    <span class="text-brand-dark font-semibold text-xl ml-2">4.2</span>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 fade-up">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Fantastic service! Our windows have never been this clean. The team was polite, fast, and left absolutely no mess behind."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-blue/10 rounded-full flex items-center justify-center text-brand-blue font-bold">M</div>
+                        <div>
+                            <div class="font-semibold text-sm">Marie Peeters</div>
+                            <div class="text-xs text-gray-400">Homeowner, Gent</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 fade-up" style="transition-delay: 100ms">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Very professional and quick. Highly recommended in Gent. They handle our office windows monthly and it's always perfect."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-brand-blue/10 rounded-full flex items-center justify-center text-brand-blue font-bold">J</div>
+                        <div>
+                            <div class="font-semibold text-sm">Jan De Smet</div>
+                            <div class="text-xs text-gray-400">Business Owner</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Contact Info & Map -->
+                <div class="fade-up">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready for perfectly clean windows?</h2>
+                    <p class="text-gray-500 mb-8 text-lg">We proudly serve Gent and surrounding areas. Contact us today for your free, no-obligation quote.</p>
+                    
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-light rounded-xl flex items-center justify-center text-brand-blue shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg">Address</h4>
+                                <p class="text-gray-500">Perfect Window Cleaning Gent<br>Coupure Rechts 88<br>9000 Gent, Belgium</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-brand-light rounded-xl flex items-center justify-center text-brand-blue shrink-0">
+                                <i data-lucide="phone" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg">Phone</h4>
+                                <a href="tel:+3292234932" class="text-brand-blue hover:underline text-lg">+32 9 223 49 32</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Simplified Map Representation -->
+                    <div class="w-full h-64 bg-gray-100 rounded-3xl overflow-hidden relative shadow-inner">
+                        <img src="https://images.unsplash.com/photo-1524168280635-7fb001083e58?auto=format&fit=crop&q=80&w=800" alt="Gent Map Area" class="w-full h-full object-cover opacity-60">
+                        <div class="absolute inset-0 bg-brand-blue/10"></div>
+                        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+                            <div class="w-12 h-12 bg-brand-blue text-white rounded-full flex items-center justify-center shadow-lg mb-2">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <span class="bg-white px-4 py-1 rounded-full text-sm font-bold shadow-md">Gent, Belgium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="bg-brand-light p-8 md:p-10 rounded-3xl shadow-sm border border-gray-100 fade-up" style="transition-delay: 100ms">
+                    <h3 class="text-2xl font-bold mb-6">Request Your Free Quote</h3>
+                    <form onsubmit="event.preventDefault();" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-blue/50 focus:border-brand-blue transition-all bg-white" placeholder="John Doe">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Phone</label>
+                                <input type="tel" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-blue/50 focus:border-brand-blue transition-all bg-white" placeholder="+32...">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                                <input type="email" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-blue/50 focus:border-brand-blue transition-all bg-white" placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Address</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-blue/50 focus:border-brand-blue transition-all bg-white" placeholder="Street, Number, Postal Code">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Message / Details</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand-blue/50 focus:border-brand-blue transition-all bg-white resize-none" placeholder="Tell us about your property..."></textarea>
+                        </div>
+                        <button class="w-full bg-brand-blue text-white font-semibold py-4 rounded-xl hover:bg-sky-400 transition-all shadow-lg shadow-brand-blue/30 mt-4 flex items-center justify-center gap-2">
+                            Request Quote <i data-lucide="send" class="w-5 h-5"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white/70 py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 items-center md:items-start text-center md:text-left">
+                <div>
+                    <div class="flex items-center justify-center md:justify-start gap-2 mb-4">
+                        <i data-lucide="droplets" class="w-6 h-6 text-brand-blue"></i>
+                        <span class="font-bold text-xl text-white">Perfect Window Cleaning</span>
+                    </div>
+                    <p class="text-sm">Premium window cleaning services for Gent and surrounding areas.</p>
+                </div>
+                <div class="flex flex-col space-y-2">
+                    <h4 class="text-white font-semibold mb-2">Quick Links</h4>
+                    <a href="#" class="hover:text-brand-blue transition-colors text-sm">Home</a>
+                    <a href="#services" class="hover:text-brand-blue transition-colors text-sm">Services</a>
+                    <a href="#contact" class="hover:text-brand-blue transition-colors text-sm">Contact</a>
+                </div>
+                <div class="flex flex-col space-y-2">
+                    <h4 class="text-white font-semibold mb-2">Contact Info</h4>
+                    <span class="text-sm">Coupure Rechts 88, 9000 Gent, Belgium</span>
+                    <a href="tel:+3292234932" class="text-sm hover:text-brand-blue transition-colors">+32 9 223 49 32</a>
+                    <div class="flex items-center justify-center md:justify-start gap-1 text-yellow-400 mt-2">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <span class="text-white/70 text-sm ml-1">4.2 Google Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-white/10 text-center text-xs">
+                &copy; <span id="year"></span> Perfect Window Cleaning Gent. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="fixed bottom-0 left-0 right-0 p-4 bg-white/80 backdrop-blur-lg border-t border-gray-200 md:hidden z-50 transform translate-y-full transition-transform duration-300" id="mobileCta">
+        <div class="flex gap-4">
+            <a href="tel:+3292234932" class="flex-1 bg-brand-dark text-white text-center py-3 rounded-xl font-medium flex items-center justify-center gap-2">
+                <i data-lucide="phone" class="w-5 h-5"></i> Call
+            </a>
+            <a href="#contact" class="flex-1 bg-brand-blue text-white text-center py-3 rounded-xl font-medium shadow-lg shadow-brand-blue/30">
+                Get Quote
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
